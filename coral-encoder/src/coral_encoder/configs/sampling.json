@@ -1,0 +1,85 @@
+{
+  "host_eligibility": {
+    "min_projected_psite_mass_inclusive": 5,
+    "measurement": "unthinned CP1-admitted source transcript",
+    "selection_stage": "before drawing the thinning fraction or the mask",
+    "keep_eligible_tiles_after_thinning_to_zero": true
+  },
+  "training_thinning": {
+    "unit": "whole source read",
+    "distribution": "log_uniform",
+    "minimum_fraction": 0.03,
+    "minimum_expected_input_depth_reads": 300000,
+    "lower_bound": "max(0.03, 300000 / D_source)",
+    "upper_bound": 1.0,
+    "input_cpm_depth": "d * D_source",
+    "target": "unthinned CP1-admitted counts and full exposure"
+  },
+  "training_mask": {
+    "fraction_range": [
+      0.25,
+      0.35
+    ],
+    "span_length_distribution": "discrete_uniform",
+    "min_span_nt_inclusive": 15,
+    "max_span_nt_inclusive": 75,
+    "visible_corruption_fraction": 0.1,
+    "loss_edge_trim_nt": 0
+  },
+  "masked_input_rule": "For each mask in training or inference, remove the entire read from the visible input if its positive-weight offset support intersects both masked and visible bases. Use the full transcript mask across tile copies.",
+  "edge_audit": {
+    "inference_block_nt": 60,
+    "edge_nt_per_end": 3,
+    "interior_nt": 54,
+    "evaluation_split": "pretrain-val"
+  },
+  "regions": {
+    "early_cds_nt": 300,
+    "cryptic_tile_weight": 3.0,
+    "cryptic_span_weight": 3.0,
+    "utr3_span_weight": 1.5,
+    "default_span_weight": 1.0,
+    "majority": "at least half of owned mappable masked bases, cryptic union first; unweighted mean over supervised spans after multiplying each full three-term loss",
+    "coordinates": "Per-transcript annotated GENCODE v45 CDS. Annotated downstream UTR starts at cds_end in the CP2 coordinate dictionary, including the stop codon as in the v45 UTR feature.",
+    "noncoding_biotypes": [
+      "lncRNA",
+      "processed_transcript",
+      "retained_intron",
+      "miRNA",
+      "misc_RNA",
+      "Mt_rRNA",
+      "Mt_tRNA",
+      "rRNA",
+      "ribozyme",
+      "sRNA",
+      "scRNA",
+      "scaRNA",
+      "snRNA",
+      "snoRNA",
+      "vault_RNA",
+      "IG_C_pseudogene",
+      "IG_J_pseudogene",
+      "IG_V_pseudogene",
+      "IG_pseudogene",
+      "TR_J_pseudogene",
+      "TR_V_pseudogene",
+      "processed_pseudogene",
+      "pseudogene",
+      "rRNA_pseudogene",
+      "transcribed_processed_pseudogene",
+      "transcribed_unitary_pseudogene",
+      "transcribed_unprocessed_pseudogene",
+      "unitary_pseudogene",
+      "unprocessed_pseudogene"
+    ],
+    "unresolved": "Unlisted no-CDS biotypes, including protein_coding_CDS_not_defined, TEC, artifact and translated_processed_pseudogene, receive the default weight."
+  },
+  "audit": {
+    "training_tiles": 512,
+    "poisson_seed": 33027,
+    "poisson_rtol": 1e-08,
+    "poisson_atol": 1e-10,
+    "gradient_measure": "sum fixed-batch head parameter gradients over audited spans, norm per region divided by summed region norms, one common span-count denominator per schedule",
+    "legacy_comparison": "Reuse BAM, d, mask seed and tile uniform variate; weight CP2 legacy enriched tiles 2x. Also compare unit vs static loss weights on exactly the same 3x draws."
+  }
+}

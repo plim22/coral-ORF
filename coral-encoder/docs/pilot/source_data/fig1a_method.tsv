@@ -1,0 +1,27 @@
+stage	input_or_operation	specification
+Transcript tile	sequence, canonical host phase, mappability, masked P-sites	1024 nt input, 720 nt interior
+CORAL encoder	multiscale convolution followed by rotary attention	[3, 9, 15, 29] nt kernels, 4 blocks, width 64
+Learned prior	density and frame shares	four staggered 60 nt masks
+Window update	observed frame counts, mappable exposure and library-specific frame mixing	posterior density and frame shares
+Route activity	posterior density times route-frame share above minimum frame share	CPM per nt
+HLA-I ranking	MHCflurry presentation logit plus saturating activity bonus	maximum over candidate routes
+Example	transcript	ENST00000395715.8
+Example	library	GSM5527735
+Example	route_frame	2
+Example	tile_left	-152
+Example	interior_left	0
+Example	kernels_nt	3,9,15,29
+Example	blocks	4
+Example	width	64
+Example	depth	79190481
+Example	exposure	5305.762227
+Example	mappable_nt	67
+Example	mixing_matrix	[[0.6928678579095608, 0.16472683130188107, 0.14240531078855792], [0.14240531078855792, 0.6928678579095608, 0.16472683130188107], [0.16472683130188107, 0.14240531078855792, 0.6928678579095608]]
+Example	posterior_density	0.0190051247627381
+Example	route_activity	0.00508410574669993
+Example	share_0	0.5885017703574302
+Example	share_1	0.07199293562829295
+Example	share_2	0.33950529401427676
+Example	count_0	53.16491183731705
+Example	count_1	13.851271471008658
+Example	count_2	35.05441654007882

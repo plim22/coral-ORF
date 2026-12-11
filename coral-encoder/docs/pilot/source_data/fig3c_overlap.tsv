@@ -1,0 +1,7 @@
+cohort	input	endpoint	assays	eligible	price_only	shared	coral_only	detected_union
+B721	pooled	B721@50	92	452	50	50	26	126
+B721	v45_covered	B721@50	92	404	50	50	26	126
+Ruiz	2%	Ruiz@300	3	135	14	3	13	30
+Ruiz	2%	Ruiz@50	3	135	10	2	8	20
+Ruiz	pooled	Ruiz@300	3	135	6	14	6	26
+Ruiz	pooled	Ruiz@50	3	135	5	11	3	19

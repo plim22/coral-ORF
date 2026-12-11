@@ -1,0 +1,17 @@
+{
+  "seeds": [73001, 73002, 73003],
+  "arms": ["intact", "shuffle", "sequence"],
+  "steps": 30000,
+  "schedule": "one-stage Default",
+  "native_host_fractions": {"zero": 0.05, "positive_below_5": 0.05, "at_least_5": 0.90},
+  "holdout": "HCAEC",
+  "loss_scale": "reuse CP4 frozen common NB dispersion, magnitude weight and EB comparator",
+  "selection": "earliest minimum across 1k checkpoints of equal mean 5UTR and shifted losses on non-HCAEC CP2 select families",
+  "gate": "all three seeds independently pass the registered CP5 cryptic decoder and sparse/dense frame-MSE checks",
+  "calibration_review": "Report paired intervals and host support strata before claiming correction",
+  "stage1": "Use original CP6 assay universes, positive gate and budgets. Average seed-specific normalized translation bonuses at each route after per-seed replicate pooling.",
+  "price2_bonus": "confirmed in-frame call gives log(100), absent or unresolved gives zero; pooled calls use union",
+  "consensus": {"mean": "(P2_bonus+intact_bonus)/2", "max": "max(P2_bonus,intact_bonus) on the common monotone positive-gate scale", "selection": "equal weight to pooled B721 overall Recall@50 and the equal-line mean pooled Ruiz Recall@300. Prefer mean on exact tie. No other formula or weight fitted."},
+  "exclude_kowar": ["u2os_dmso_ribo_s1", "GSM8615650", "SRR31253900"],
+  "centering": {"reference": "one confirmed v45 canonical CDS per gene; longest complete coding sequence then transcript ID; unique mappable interior sense positions excluding first and last 15 codons; require at least 5 native baseline P-sites across DMSO replicates; include Taxol zeros", "rate": "sum of native projected reference P-sites divided by sum of retained depth, in CPM in each condition", "delta0": "median over eligible genes of log((Taxol_CPM + 0.5)/(DMSO_CPM + 0.5)); equal gene weights, per cell line", "dynamic": "use max(delta0,0) in the v3.3 dynamic term. Fixed 0.5 CPM pseudocount. Empty reference is unassessable."}
+}

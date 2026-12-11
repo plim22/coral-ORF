@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coral-S"
+version = "0.1.0"
+description = "An opportunity-adjusted complementary log-log source model for ORF loci"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "pandas>=2.2", "scipy>=1.11"]
+
+[project.scripts]
+coral-s-demo = "coral_s.demo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

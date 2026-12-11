@@ -1,0 +1,3 @@
+model,cohort,target,positives,retained,candidate_nominated,candidate_total,recovered50,macro_recall50
+MHCflurry,all_union_135,0.95,135,124,1561506,5700945,8,0.0664944664944665
+MHCflurry+S,all_union_135,0.95,135,124,1454662,5700945,9,0.06276906276906277

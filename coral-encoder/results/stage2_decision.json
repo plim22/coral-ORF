@@ -1,0 +1,26 @@
+{
+  "evidence": {
+    "73001": {
+      "decision": "pass",
+      "fixture": "d6b3703cb2a0134ed0cb0dd99cf04cb41b885531f2eed22736561f752c803b86",
+      "gate": "1a47d83bcab9df702dec66001118b4c8d97267c92f97e8e16227b2c53eba2327",
+      "silence": "a473bd89cb54750c077893fe147202dc044497c913bd3a85e8376bd04048dab9",
+      "support": "945ab581c772e4a111a42ef1ef377a2966d041df05afbefe1bf397c6ad0f263d"
+    },
+    "73002": {
+      "decision": "fail",
+      "fixture": "63a06c2f4482899fe93a5c9723662874a4e1b6dcfa7c3b142ba8e970b58d162e",
+      "gate": "19c0d330d0bd4e45c731db865b2e0e9afbc253744837317f03c2095acfef8311",
+      "silence": "2508e1c59552f255e6e75bf56f2835f177dfa2a26beed7d17347e659253dd8c3",
+      "support": "4a7a86094ab44dee20d730115195e2e28ab32bf1672b79decea559e69090f337"
+    },
+    "73003": {
+      "decision": "pass",
+      "fixture": "6ee3fb33fac91046a99dea8267c76de8f78ffc9c0ce4f520d9cb3c80aca11255",
+      "gate": "924447420b9d6236d9195c4479f981f87a471e23415370764f63517a04f57f68",
+      "silence": "f5164869c29f68b4a643fbc761cd71bca154fe888bec811ade1182ef41ddb571",
+      "support": "8bd7ece453c2c74ae5689fb6b4c859b0ed5dbc1b4212408ca12dbef14e1b64fa"
+    }
+  },
+  "numerical_pass": false
+}

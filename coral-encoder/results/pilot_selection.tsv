@@ -1,0 +1,7 @@
+split	region	rows	components	heldout_rows
+gate	cds	128	74	8
+gate	shifted	128	85	8
+gate	utr5	128	74	8
+select	cds	128	84	8
+select	shifted	128	88	8
+select	utr5	128	82	8

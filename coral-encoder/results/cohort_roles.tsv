@@ -1,0 +1,43 @@
+cohort	stage	role
+Chothani (other)	Fitting	Used
+Chothani (other)	Pilot selection	Used
+Chothani (other)	CP7 selection	Used
+Chothani (other)	Calibration	Used
+Chothani (other)	Replicate gate	Used
+Chothani (other)	Rank development	Outside scope
+Chothani (other)	Blinded transfer	Outside scope
+Chothani HCAEC	Fitting	Outside scope
+Chothani HCAEC	Pilot selection	Used
+Chothani HCAEC	CP7 selection	Held out
+Chothani HCAEC	Calibration	Outside scope
+Chothani HCAEC	Replicate gate	Used
+Chothani HCAEC	Rank development	Outside scope
+Chothani HCAEC	Blinded transfer	Outside scope
+Gillen HEK293	Fitting	Used
+Gillen HEK293	Pilot selection	Used
+Gillen HEK293	CP7 selection	Used
+Gillen HEK293	Calibration	Used
+Gillen HEK293	Replicate gate	Used
+Gillen HEK293	Rank development	Outside scope
+Gillen HEK293	Blinded transfer	Outside scope
+Ruiz Cuevas	Fitting	Outside scope
+Ruiz Cuevas	Pilot selection	Outside scope
+Ruiz Cuevas	CP7 selection	Outside scope
+Ruiz Cuevas	Calibration	Outside scope
+Ruiz Cuevas	Replicate gate	Outside scope
+Ruiz Cuevas	Rank development	Used
+Ruiz Cuevas	Blinded transfer	Outside scope
+B721	Fitting	Outside scope
+B721	Pilot selection	Outside scope
+B721	CP7 selection	Outside scope
+B721	Calibration	Outside scope
+B721	Replicate gate	Outside scope
+B721	Rank development	Used
+B721	Blinded transfer	Outside scope
+Kowar	Fitting	Outside scope
+Kowar	Pilot selection	Outside scope
+Kowar	CP7 selection	Outside scope
+Kowar	Calibration	Outside scope
+Kowar	Replicate gate	Outside scope
+Kowar	Rank development	Outside scope
+Kowar	Blinded transfer	Reserved

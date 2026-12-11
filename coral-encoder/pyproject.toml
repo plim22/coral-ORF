@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coral-encoder"
+version = "0.1.0"
+description = "A masked ribosome profiling encoder for reading-frame activity"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "pandas>=2.2", "torch>=2.5"]
+
+[project.optional-dependencies]
+test = ["scipy>=1.11"]
+parquet = ["pyarrow>=14"]
+
+[project.scripts]
+coral-encoder-demo = "coral_encoder.demo:main"
+coral-encoder-train = "coral_encoder.train:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+coral_encoder = ["configs/*.json"]
+
+[[tool.setuptools.ext-modules]]
+name = "coral_encoder._track"
+sources = ["src/coral_encoder/_native/track.cpp"]
+language = "c++"
+extra-compile-args = ["-std=c++17"]

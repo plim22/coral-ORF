@@ -1,0 +1,14 @@
+{
+  "frame_count": 3,
+  "prior_floor": 0.0001,
+  "prior_floor_method": "Euclidean projection of the aggregated window prior onto the simplex with each component >= prior_floor",
+  "prior_mass_constraint": "n0 > 0",
+  "dirichlet_concentration": "1 + n0 * a",
+  "objective_log_prior_coefficients": "n0 * a",
+  "data_term": "sum over frames f with k[f] > 0 of k[f] * log((B @ alpha)[f])",
+  "prior_term": "n0 * sum over j of a[j] * log(alpha[j])",
+  "zero_count_solution": "a",
+  "uniform_bleed_solution": "a",
+  "identity_bleed_solution": "(k + n0 * a) / (sum(k) + n0)",
+  "phased_share": "alpha_map - min(alpha_map), without renormalization"
+}
